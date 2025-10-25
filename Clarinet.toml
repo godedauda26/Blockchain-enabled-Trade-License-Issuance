@@ -5,8 +5,12 @@ authors = []
 telemetry = true
 cache_dir = '.\.cache'
 requirements = []
-[contracts.Blockchain-enabled-Trade-License-Issuance]
+[contracts.trade-license]
 path = 'contracts/Blockchain-enabled-Trade-License-Issuance.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.license-metadata-registry]
+path = 'contracts/license-metadata-registry.clar'
 clarity_version = 3
 epoch = 3.1
 [repl.analysis]
